@@ -1,5 +1,12 @@
 Welcome to the india_analysis_UDA wiki!
 
+**Potential Analyses**
+
+* Clustering within headlines mentioning Muslims, pre/post 2014
+* Sentiment Analysis within headlines mentioning Muslims, parliamentary answers mentioning Muslims, pre/post 2014
+
+
+
 **Resources**
 
 Supervised topic modeling:
