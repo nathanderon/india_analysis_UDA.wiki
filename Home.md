@@ -1,13 +1,19 @@
 Welcome to the india_analysis_UDA wiki!
 
-**Potential Analyses**
+**Completed Analysis**
+*Topic Modeling, All Parliamentary Qs
+*Topic Modeling, All Headlines
+*Topic Modeling, Modi Speeches
+*Topic Modeling, Religious Headlines
+*Sentiment Analysis, Religious Headlines pre/post
+*Sentiment Analysis, Modi Speeches
 
-* Clustering within headlines mentioning Muslims, pre/post 2014
-* Sentiment Analysis within headlines mentioning Muslims, parliamentary answers mentioning Muslims, pre/post 2014
+**To-Do Analysis**
+*Sentiment Analysis, Religious Parliamentary Qs pre/post
+*Topic Modeling, Religious Parliamentary Qs
+*Clustering, All Parliamentary Qs
 
-
-
-**Resources**
-
-Supervised topic modeling:
-https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=6&ved=2ahUKEwjXic28kOnnAhWMmHIEHQl3CD0QFjAFegQIAhAB&url=https%3A%2F%2Fwww.mdpi.com%2F2073-8994%2F11%2F12%2F1486%2Fpdf&usg=AOvVaw28CHzGOOi_0C8GjEFI0w8J
+**Research Questions**
+*Is there a difference in how the government discusses religious issues before and after the 2014 elections?
+*Is there a difference in how religious topics are covered in the press before and after the 2014 elections?
+*If not, what does the Indian government mainly discuss?
